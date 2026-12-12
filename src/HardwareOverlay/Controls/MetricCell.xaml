@@ -1,0 +1,34 @@
+<UserControl x:Class="HardwareOverlay.Controls.MetricCell"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             VerticalAlignment="Top">
+
+    <!-- DataContext of LayoutRoot is the control itself (set in code), so bindings read its properties. -->
+    <Grid x:Name="LayoutRoot" Background="Transparent">
+        <Grid.ColumnDefinitions>
+            <ColumnDefinition Width="Auto" />
+            <ColumnDefinition Width="*" />
+        </Grid.ColumnDefinitions>
+        <Grid.RowDefinitions>
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+            <RowDefinition Height="Auto" />
+        </Grid.RowDefinitions>
+
+        <TextBlock x:Name="LabelText" Text="{Binding Label}" Style="{StaticResource MetricLabel}" />
+
+        <TextBlock x:Name="ValueText" Style="{StaticResource MetricValue}">
+            <Run Text="{Binding Value, Mode=OneWay}" Foreground="{Binding ValueBrush, Mode=OneWay}" /><Run
+                 Text="{Binding Unit, Mode=OneWay}" Style="{StaticResource MetricUnit}" />
+        </TextBlock>
+
+        <Grid x:Name="Bar" Height="3">
+            <Border Background="{StaticResource TrackBrush}" CornerRadius="1.5" />
+            <Border Background="{Binding Accent}" CornerRadius="1.5" RenderTransformOrigin="0,0.5">
+                <Border.RenderTransform>
+                    <ScaleTransform x:Name="FillScale" ScaleX="0" />
+                </Border.RenderTransform>
+            </Border>
+        </Grid>
+    </Grid>
+</UserControl>

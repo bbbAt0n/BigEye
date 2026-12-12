@@ -1,0 +1,13 @@
+<UserControl x:Class="HardwareOverlay.Controls.Mascot"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             IsHitTestVisible="False">
+
+    <!-- Big Eye mascot. Copyright (c) 2026 bbbAt0n. All rights reserved.
+         NOT covered by the MIT License: see MASCOT-LICENSE.md. Do not reuse outside Big Eye. -->
+
+    <!-- Pixel-art mascot: a small bitmap redrawn 12 times a second, scaled up by a whole number
+         with nearest-neighbour sampling so every pixel stays a crisp square. Drawing is in MascotRenderer.cs. -->
+    <Image x:Name="Sprite" Stretch="Fill" RenderOptions.BitmapScalingMode="NearestNeighbor"
+           SnapsToDevicePixels="True" />
+</UserControl>

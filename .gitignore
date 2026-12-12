@@ -1,0 +1,15 @@
+# Build output
+bin/
+obj/
+artifacts/
+
+# Mascot preview tool output
+tools/MascotPreview/build/
+tools/MascotPreview/out/
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.user
+*.suo
