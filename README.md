@@ -94,6 +94,7 @@ powershell -ExecutionPolicy Bypass -File scripts\publish.ps1
 ```
 src/HardwareOverlay/
   App.xaml(.cs)                    startup, single instance, error logging
+  Assets/BigEye.ico                application and tray icon
   MainWindow.xaml(.cs)             card, drag and snap, menu, transparency, tray
   Themes/Styles.xaml               colours, fonts, icons, tiles, menu and slider styles
   Controls/                        DetailTile, MetricCell, Sparkline, HoverHint, Mascot*

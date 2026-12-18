@@ -3,6 +3,7 @@
         xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
         xmlns:controls="clr-namespace:HardwareOverlay.Controls"
         Title="Big Eye"
+        Icon="pack://application:,,,/Assets/BigEye.ico"
         WindowStyle="None"
         AllowsTransparency="True"
         Background="Transparent"

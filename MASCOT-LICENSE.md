@@ -14,6 +14,7 @@ The rest of Big Eye is open source under the MIT License (see [LICENSE](LICENSE)
   - `src/HardwareOverlay/Controls/MascotPose.cs`
   - `src/HardwareOverlay/Controls/Mascot.xaml`
   - `src/HardwareOverlay/Controls/Mascot.xaml.cs`
+  - `src/HardwareOverlay/Assets/BigEye.ico`
   - everything in `tools/MascotPreview/`
 - pictures and videos of it, such as those in `docs/images/` and on the releases page.
 
